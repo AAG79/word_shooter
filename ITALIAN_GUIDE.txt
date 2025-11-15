@@ -1,0 +1,109 @@
+╔══════════════════════════════════════════════════════════════════╗
+║          CACCIA ALLE LETTERE - Guida Rapida Italiana            ║
+╚══════════════════════════════════════════════════════════════════╝
+
+🎮 AVVIO DEL GIOCO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   python3 main.py
+
+🎯 OBIETTIVO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Spara alle lettere nell'ordine corretto per formare le parole!
+
+🕹️ CONTROLLI
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+MOUSE / TASTIERA:
+   • Mouse               → Mira il mirino
+   • Click Sinistro      → Spara alla lettera
+   • Frecce Su/Giù       → Naviga menu
+   • Invio / Spazio      → Inizia / Seleziona
+   • ESC                 → Menu / Esci
+   • L                   → Cambia lingua (IT ↔ EN)
+
+JOYSTICK:
+   • Stick Analogico     → Mira il mirino
+   • Pulsante A          → Spara / Seleziona
+   • Pulsante B          → Indietro / Annulla
+   • D-pad Su/Giù        → Naviga menu
+   • Grilletto Destro    → Spara (alternativo)
+
+📊 PUNTEGGIO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   ✓ Lettera corretta:    +100 punti (+ bonus tempo fino a +50)
+   ✗ Lettera sbagliata:   -50 punti
+   ⏱️ Troppo lento:        -10 punti (dopo 60 secondi)
+   🎉 Parola completata:  +200 punti bonus
+
+⏱️ TEMPO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Hai 1 MINUTO (60 secondi) per sparare a ogni lettera!
+Il timer si resetta dopo ogni lettera corretta.
+
+🔊 PROMEMORIA VOCALE
+Ogni 10 secondi, il gioco pronuncia la lettera da sparare!
+Utile per non dimenticare quale lettera cercare.
+
+📚 DIFFICOLTÀ
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   FACILE:   Parole di 3-5 lettere (GATTO, CANE, SOLE, LUNA, CASA)
+   MEDIO:    Parole di 5-6 lettere (SCUOLA, GELATO, TRENO, PIZZA)
+   DIFFICILE: Parole di 8+ lettere (ELEFANTE, ARCOBALENO, DINOSAURO)
+
+Tutte le parole sono in ITALIANO! 🇮🇹
+
+🌐 CAMBIO LINGUA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Premi 'L' nel menu principale per cambiare tra:
+   🇮🇹 ITALIANO (predefinito)
+   🇬🇧 INGLESE
+
+🎮 COME SI GIOCA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Seleziona la difficoltà (Facile/Medio/Difficile)
+2. Premi INVIO per iniziare
+3. Ascolta la parola da formare
+4. Vedi la parola al centro dello schermo
+5. Muovi il mouse/joystick per mirare
+6. Spara alle lettere NELL'ORDINE CORRETTO
+7. Completa 5 parole per salire di livello!
+
+💡 SUGGERIMENTI
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Spara velocemente per ottenere bonus tempo
+• Evita le lettere sbagliate (perdita di punti)
+• Hai 60 secondi per ogni lettera (molto tempo!)
+• Ogni 10 secondi il gioco pronuncia la lettera da cercare
+• Le lettere rimbalzano sui bordi
+• Tutte le lettere necessarie sono sempre presenti
+• Il gioco continua automaticamente dopo ogni parola
+• Parole italiane: GATTO, CANE, GELATO, PIZZA, ecc.
+
+❤️ VITE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Inizi con 3 vite
+Il gioco finisce quando perdi tutte le vite
+
+📈 PROGRESSIONE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• 5 parole per livello
+• La difficoltà aumenta automaticamente
+• Livello 3: passa a MEDIO
+• Livello 5: passa a DIFFICILE
+
+🎯 BUON DIVERTIMENTO!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Gioco educativo per imparare l'alfabeto divertendosi!
+Perfetto per bambini su Raspberry Pi 4!
+

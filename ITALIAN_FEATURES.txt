@@ -1,0 +1,209 @@
+╔══════════════════════════════════════════════════════════════════╗
+║         🇮🇹 ITALIAN PRONUNCIATION & BACKGROUND IMAGE             ║
+╚══════════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1️⃣  ITALIAN TTS PRONUNCIATION ✅
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Il gioco ora pronuncia le lettere in ITALIANO!
+
+🗣️ Come funziona:
+  • Il sistema TTS cambia automaticamente la voce in italiano
+  • Ogni 10 secondi, il gioco pronuncia la lettera da sparare
+  • La pronuncia è corretta per i bambini italiani
+  • Quando cambi lingua (tasto L), anche la voce cambia
+
+📢 Esempio di pronuncia:
+  Parola: GATTO
+  
+  0:00 - TTS (italiano): "Forma la parola: GATTO"
+  0:10 - TTS (italiano): "GI" (come in "giorno")
+  0:20 - TTS (italiano): "GI"
+  Sparo! → Lettera G colpita
+  
+  0:30 - TTS (italiano): "A" (come in "amore")
+  0:40 - TTS (italiano): "A"
+  Sparo! → Lettera A colpita
+  
+  0:50 - TTS (italiano): "TI" (come in "tavolo")
+  1:00 - TTS (italiano): "TI"
+  Sparo! → Lettera T colpita
+  
+  E così via...
+
+🔄 Cambio lingua:
+  • In italiano: pronuncia italiana
+  • In inglese: pronuncia inglese (tasto L)
+  • Cambio automatico quando cambi lingua nel menu
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2️⃣  BACKGROUND WORD IMAGE ✅
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Immagine gigante della parola sullo sfondo!
+
+👁️ Caratteristiche visive:
+  • Parola enorme (300pt font) al centro dello schermo
+  • Trasparenza al 12% (molto leggera)
+  • Colore grigio scuro (40, 40, 40)
+  • Non disturba il gioco
+  • Aiuta i bambini a ricordare la parola
+
+📐 Esempio visivo:
+
+┌──────────────────────────────────────────────────┐
+│                                                  │
+│                                                  │
+│                    G A T T O                     │  ← Molto grande
+│                                                  │  ← Molto trasparente
+│         📝 G A T T O  (parola attiva)           │
+│                                                  │
+│     🔤 Lettere che volano                       │
+│         G  A  T  O                              │
+│                                                  │
+│     🎯 Mirino                                   │
+│                                                  │
+└──────────────────────────────────────────────────┘
+
+🎨 Design intelligente:
+  • Sfondo: grigio scuro (#282828)
+  • Parola gigante: grigio medio con alpha 30/255
+  • Parola attiva: giallo brillante al centro
+  • Lettere volanti: bianche e colorate
+  • Mirino: rosso
+
+💡 Benefici educativi:
+  ✓ I bambini vedono sempre la parola completa
+  ✓ Non devono ricordare l'intera parola
+  ✓ Riconoscimento visivo della forma della parola
+  ✓ Aiuto discreto che non distrae
+  ✓ Rinforzo dell'apprendimento
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📝 FILES MODIFICATI
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✏️ utils/tts_manager.py
+  • Aggiunto current_language tracker
+  • Aggiunto _set_italian_voice() method
+  • Aggiunto _set_english_voice() method
+  • Aggiunto set_language(is_italian) method
+  • Inizializzazione predefinita in italiano
+  • Ricerca automatica della voce italiana
+  
+✏️ game/states/play_state.py
+  • Aggiunto big_font (300pt) per parola sfondo
+  • Aggiunto background_word_surface
+  • Aggiunto _create_background_word_image() method
+  • Modificato load_new_word() per impostare lingua TTS
+  • Modificato update() per usare lingua corretta nei reminder
+  • Modificato draw() per disegnare sfondo parola
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 GAMEPLAY COMPLETO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Esperienza di gioco ottimizzata per bambini italiani:
+
+🎮 Avvio gioco:
+  1. Menù in italiano
+  2. Seleziona difficoltà
+  3. Inizia a giocare
+
+📖 Durante il gioco (esempio parola "SCUOLA"):
+
+  00:00 - Caricamento parola
+    🔊 TTS (italiano): "Forma la parola: SCUOLA"
+    🖼️ Sfondo: "SCUOLA" gigante e trasparente
+    📝 Box centrale: "S C U O L A" (S gialla)
+    🔤 Lettere volanti: S, C, U, O, L, A + extra
+  
+  00:10 - Primo reminder
+    🔊 TTS (italiano): "ESSE"
+    👁️ Bambino vede "SCUOLA" sullo sfondo
+    👆 Sa che deve cercare la "S"
+  
+  00:15 - Bambino spara alla S
+    💥 Colpo!
+    🔊 TTS: "Corretto!"
+    📝 Box: "S C U O L A" (C gialla adesso)
+    ⏱️ Timer reset per lettera "C"
+  
+  00:25 - Secondo reminder (lettera C)
+    🔊 TTS (italiano): "CI"
+    👁️ Sfondo ancora "SCUOLA"
+    
+  E così via fino al completamento...
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✅ TESTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ Italian TTS initialization
+✓ Voice language switching
+✓ Background word image rendering
+✓ Alpha transparency (30/255)
+✓ Correct word positioning
+✓ Font size (300pt)
+✓ Integration with play state
+
+Tutti i test: PASSED! ✅
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎓 BENEFICI EDUCATIVI
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Per bambini italiani che imparano a leggere:
+
+✓ Pronuncia corretta italiana
+  • Lettere pronunciate come in italiano
+  • Rinforzo fonetico naturale
+  • Apprendimento della pronuncia corretta
+
+✓ Supporto visivo continuo
+  • Parola sempre visibile sullo sfondo
+  • Non devono memorizzare tutta la parola
+  • Riconoscimento della forma della parola
+  • Riduce frustrazione
+
+✓ Apprendimento multimodale
+  • Visivo: vedono la parola
+  • Uditivo: sentono le lettere in italiano
+  • Cinestetico: sparano alle lettere
+  • Rinforzo: feedback positivo
+
+✓ Accessibilità migliorata
+  • Reminder ogni 10 secondi
+  • Sfondo parola come promemoria visivo
+  • 60 secondi per lettera (tempo generoso)
+  • Auto-continue (nessuna interruzione)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🚀 COME USARE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Avvia il gioco:
+   python3 main.py
+
+2. Il gioco parte in italiano automaticamente
+   • Voce italiana attiva
+   • Parole italiane caricate
+   • Sfondo parola abilitato
+
+3. Durante il gioco:
+   • Ascolta la parola pronunciata
+   • Guarda lo sfondo per vedere la parola completa
+   • Ogni 10 secondi senti la lettera da cercare
+   • Spara alle lettere nell'ordine corretto
+
+4. Cambia lingua (opzionale):
+   • Premi L per cambiare a inglese
+   • La voce cambia automaticamente
+   • Le parole diventano inglesi
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🇮🇹 Perfetto per bambini italiani! 🎯📚
+
+Buon divertimento con la caccia alle lettere italiane!
