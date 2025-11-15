@@ -78,7 +78,7 @@ pip install pygame numpy gtts pyttsx3
 
 ### Clone Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/word_shooter.git
+git clone https://github.com/AAG79/word_shooter.git
 cd word_shooter
 ```
 
